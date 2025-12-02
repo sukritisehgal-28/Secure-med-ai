@@ -382,8 +382,8 @@ gcloud run services describe mednotes-backend --region us-central1
 ```bash
 # Connect GitHub repository
 gcloud beta builds triggers create github \
-    --repo-name=secure-med-notes-ai \
-    --repo-owner=sakshiasati17 \
+    --repo-name=Secure-Medical-AI \
+    --repo-owner=sukritisehgal-28 \
     --branch-pattern="^main$" \
     --build-config=cloudbuild.yaml
 ```
@@ -497,7 +497,7 @@ Use the seeded credentials from `LOGIN_CREDENTIALS.txt`:
 For issues or questions:
 - Check Cloud Console: https://console.cloud.google.com/home/dashboard?project=securemed-ai
 - View logs: `gcloud run services logs read SERVICE_NAME --region us-central1`
-- GitHub Issues: https://github.com/sakshiasati17/secure-med-notes-ai/issues
+- GitHub Issues: https://github.com/sukritisehgal-28/Secure-Medical-AI/issues
 
 ---
 
