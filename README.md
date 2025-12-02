@@ -788,7 +788,7 @@ This project is for educational purposes. See `LICENSE` file for details.
 Team Members:
 - **Sakshi Asati** - [GitHub](https://github.com/sakshiasati17)
 - **Sukriti Sehgal** - [GitHub](https://github.com/sukritisehgal-28)
-- **Sukriti Sehgal**
+
 
 ---
 
