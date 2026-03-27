@@ -22,13 +22,17 @@ app = FastAPI(
     title="Secure Medical Notes API",
     description="A secure, AI-powered clinical documentation platform for healthcare teams",
     version="1.0.0",
-    lifespan=lifespan
+    lifespan=lifespan,
 )
 
 # CORS middleware
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Configure this properly for production
+    allow_origins=[
+        "https://sukritisehgal-28.github.io",
+        "http://localhost:3000",
+        "http://localhost:5173",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

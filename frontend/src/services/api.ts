@@ -1,9 +1,11 @@
 // API Service for connecting React app to FastAPI backend
-// Accept both VITE_API_BASE_URL (preferred) and legacy VITE_API_URL
+// In production (GitHub Pages), the API is served from GCP Cloud Run.
+// In local development, fall back to localhost:8000.
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
-  import.meta.env.VITE_API_URL ||
-  'http://localhost:8000';
+  (import.meta.env.PROD
+    ? 'https://mednotes-backend-957293469884.us-central1.run.app'
+    : 'http://localhost:8000');
 
 interface LoginResponse {
   access_token: string;
