@@ -4,7 +4,7 @@
 const API_BASE_URL =
   import.meta.env.VITE_API_BASE_URL ||
   (import.meta.env.PROD
-    ? 'https://mednotes-backend-957293469884.us-central1.run.app'
+    ? 'https://mednotes-backend-991062174364.us-central1.run.app'
     : 'http://localhost:8000');
 
 interface LoginResponse {
