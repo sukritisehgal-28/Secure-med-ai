@@ -4,6 +4,8 @@
 
 A secure, full-stack medical documentation platform that empowers healthcare teams with AI-powered note summarization, risk assessment, and intelligent clinical insights. Built with modern technologies and HIPAA compliance in mind.
 
+**[Live demo](https://sukritisehgal-28.github.io/Secure-med-ai/)**
+
 [![Tech Stack](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -325,8 +327,8 @@ A secure, full-stack medical documentation platform that empowers healthcare tea
 
 ```bash
 # Clone the repository
-git clone https://github.com/sukritisehgal-28/Secure-Medical-AI.git
-cd Secure-Medical-AI
+git clone https://github.com/sukritisehgal-28/Secure-med-ai.git
+cd Secure-med-ai
 
 # Run the automated React startup script
 chmod +x scripts/setup/start_react.sh
@@ -343,8 +345,8 @@ chmod +x scripts/setup/start_react.sh
 
 #### 1. Clone Repository
 ```bash
-git clone https://github.com/sukritisehgal-28/Secure-Medical-AI.git
-cd Secure-Medical-AI
+git clone https://github.com/sukritisehgal-28/Secure-med-ai.git
+cd Secure-med-ai
 ```
 
 #### 2. Configure Environment
@@ -415,7 +417,7 @@ npm run dev
 ## 📁 Project Structure
 
 ```
-Secure-Medical-AI/
+Secure-med-ai/
 ├── 📁 api/                        # FastAPI Backend (Port 8000)
 │   ├── agents/                   # AI agents
 │   │   ├── summarization_agent.py
@@ -818,8 +820,8 @@ Team Members:
 - 📚 ReDoc: http://localhost:8000/redoc
 
 ### Issues & Support
-- 🐛 Report bugs: [GitHub Issues](https://github.com/sukritisehgal-28/Secure-Medical-AI/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/sukritisehgal-28/Secure-Medical-AI/discussions)
+- 🐛 Report bugs: [GitHub Issues](https://github.com/sukritisehgal-28/Secure-med-ai/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/sukritisehgal-28/Secure-med-ai/discussions)
 
 ---
 
